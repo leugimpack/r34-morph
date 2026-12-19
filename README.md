@@ -11,12 +11,12 @@ Projeto de referência para montar uma prévia visual de um personagem no **seu 
 
 ## Estrutura
 - `assets/`: malhas de referência.
-- `src/AssetIds.lua.example`: configuração dos IDs publicados.
+- `src/AssetIds.lua`: configuração dos IDs publicados.
 - `src/MorphPreview.client.lua`: preview local para testar posicionamento no seu próprio place.
 
 ## Como preparar
 1. Importe cada malha no Roblox Studio e publique-a como MeshPart/asset conforme o fluxo disponível na sua conta.
-2. Copie os IDs publicados para uma cópia de `src/AssetIds.lua.example`, renomeada para `AssetIds.lua`.
+2. Atualize os cinco IDs em `src/AssetIds.lua`.
 3. Coloque os scripts em `StarterPlayer > StarterPlayerScripts` e adapte o preview ao rig do seu jogo.
 4. Teste em uma experiência privada antes de publicar.
 
