@@ -1,8 +1,0 @@
--- Copie este arquivo para AssetIds.lua e substitua os valores pelos IDs publicados no Roblox Studio.
-return {
-    Torso = "rbxassetid://0000000000",
-    LeftArm = "rbxassetid://0000000000",
-    RightArm = "rbxassetid://0000000000",
-    LeftLeg = "rbxassetid://0000000000",
-    RightLeg = "rbxassetid://0000000000",
-}
